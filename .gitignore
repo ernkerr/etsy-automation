@@ -1,0 +1,9 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Other project-specific items
+.DS_Store
+npm-debug.log
